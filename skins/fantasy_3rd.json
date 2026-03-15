@@ -1,0 +1,5 @@
+{
+    "display_name": "Fantasy 3rd Edition",
+    "sidebar_color": "#2e1b0e",
+    "css": ".stApp, .stAppHeader, [data-testid='stHeader'] { background-color: #e6d5ac !important; background-image: url('https://www.transparenttextures.com/patterns/parchment.png') !important; } .stApp, p, span, label, .stMarkdown { color: #3b2416 !important; font-family: 'Georgia', serif !important; } h1, h2, h3 { color: #630a0a !important; border-bottom: 2px solid #630a0a !important; } [data-testid='stSidebar'] { background-color: #2e1b0e !important; border-right: 4px double #630a0a !important; } [data-testid='stSidebar'] * { color: #e6d5ac !important; } .stButton>button { background-color: #4a2c1d !important; color: #f7e9c8 !important; border: 2px solid #2e1b0e !important; }"
+}

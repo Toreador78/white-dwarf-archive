@@ -1,0 +1,5 @@
+{
+    "display_name": "Rogue Trader 1987",
+    "sidebar_color": "#050505",
+    "css": ".stApp { background-color: #0D0D0D !important; color: #00FF00 !important; font-family: 'Courier New', monospace !important; } h1, h2, h3 { color: #00FF00 !important; text-shadow: 0 0 10px #00FF00; border-bottom: 2px solid #00FF00; } .stButton>button { border: 1px solid #00FF00 !important; background-color: #000 !important; color: #00FF00 !important; }"
+}

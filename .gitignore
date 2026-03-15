@@ -1,0 +1,12 @@
+# Python Environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Daten & Lokales (Wichtig!)
+WhiteDwarf.sqlite3
+*.pdf
+
+# Streamlit lokaler Cache
+.streamlit/config.toml

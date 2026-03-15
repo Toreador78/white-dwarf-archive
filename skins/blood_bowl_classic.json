@@ -1,0 +1,5 @@
+{
+    "display_name": "Blood Bowl Classic",
+    "sidebar_color": "#111111",
+    "css": ".stApp { background-color: #2d5a27 !important; background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png') !important; } h1, h2, h3 { color: #ffffff !important; background-color: #1e3f66 !important; padding: 10px !important; border: 3px solid #ffd700 !important; text-align: center; text-transform: uppercase; text-shadow: 2px 2px #000; } .stButton>button { background-color: #a52a2a !important; color: white !important; border-radius: 20px !important; border: 3px solid #000 !important; font-weight: bold !important; box-shadow: 2px 2px 0px #000; } .stButton>button:hover { background-color: #ff0000 !important; transform: scale(1.05); } [data-testid='stSidebar'] { background-color: #111 !important; border-right: 5px solid #ffd700 !important; } [data-testid='stSidebar'] * { color: #ffd700 !important; } div[data-testid='stDataFrame'] { background-color: rgba(0,0,0,0.6); border: 2px solid #ffffff; }"
+}
