@@ -1,5 +1,6 @@
 import sqlite3
 import pandas as pd
+import shutil
 
 DB_PATH = "WhiteDwarf.sqlite3"
 
@@ -256,3 +257,13 @@ def get_setting(key, default=None):
         cur.execute("SELECT value FROM settings WHERE key = ?", (key,))
         res = cur.fetchone()
         return res[0] if res else default
+
+def get_db_path():
+    return "WhiteDwarf.sqlite3"
+
+def get_stats_summary():
+    with get_connection() as conn:
+        cur = conn.cursor()
+        issues = cur.execute("SELECT COUNT(*) FROM issues").fetchone()[0]
+        articles = cur.execute("SELECT COUNT(*) FROM articles").fetchone()[0]
+        return issues, articles

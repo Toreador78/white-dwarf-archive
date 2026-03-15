@@ -1,11 +1,48 @@
 import streamlit as st
 import database as db
 import pandas as pd
+import os
 
 
 def render():
     # Stellt sicher, dass das Schema aktuell ist (author_id in games)
     db.ensure_schema_updates()
+
+    # --- Sektion: Datensicherung ---
+    st.subheader("💾 Datensicherung (Backup & Restore)")
+    col1, col2 = st.columns(2)
+
+    db_path = db.get_db_path()
+
+    with col1:
+        st.write("### Export")
+        st.info("Lade die aktuelle Datenbank lokal herunter.")
+        if os.path.exists(db_path):
+            with open(db_path, "rb") as f:
+                st.download_button(
+                    label="📥 Datenbank exportieren (.sqlite3)",
+                    data=f,
+                    file_name="WhiteDwarf_Backup.sqlite3",
+                    mime="application/x-sqlite3"
+                )
+        else:
+            st.error("Datenbankdatei nicht gefunden!")
+
+    with col2:
+        st.write("### Import")
+        st.warning("⚠️ Achtung: Der Import überschreibt die aktuelle Datenbank!")
+        uploaded_file = st.file_uploader("Backup-Datei auswählen", type=["sqlite3", "db"])
+
+        if uploaded_file is not None:
+            if st.button("🚀 Backup jetzt einspielen"):
+                try:
+                    # Bestehende Datei überschreiben
+                    with open(db_path, "wb") as f:
+                        f.write(uploaded_file.getbuffer())
+                    st.success("✅ Datenbank erfolgreich wiederhergestellt! Bitte lade die Seite neu.")
+                    st.balloons()
+                except Exception as e:
+                    st.error(f"Fehler beim Import: {e}")
 
     st.header("⚙️ Stammdaten-Verwaltung")
     st.info(
