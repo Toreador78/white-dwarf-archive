@@ -10,3 +10,9 @@ WhiteDwarf.sqlite3
 
 # Streamlit lokaler Cache
 .streamlit/config.toml
+
+# macOS spezifisch
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
